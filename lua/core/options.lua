@@ -24,3 +24,11 @@ vim.opt.scrolloff = 8
 
 vim.opt.timeoutlen = 300 
 vim.opt.ttimeoutlen = 10 
+
+vim.g.have_nerd_font = true
+
+vim.o.confirm = true
+
+vim.schedule(function()
+  vim.o.clipboard = 'unnamedplus'
+end)
